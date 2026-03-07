@@ -69,7 +69,7 @@ Description = 'Custom CLI tools and build helpers'
 # NestedModules = @()
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
-FunctionsToExport = @('Get-ChildItemCustom', 'Set-LocationCustom', 'Clear-HostCustom', 'Invoke-ProjectBuild', 'Invoke-Game', 'Update-Module', 'Invoke-FuckIt')
+    FunctionsToExport = @('Get-ChildItemCustom', 'New-File', 'Invoke-ProjectBuild', 'Invoke-FuckIt', 'Set-LocationCustom', 'Clear-HostCustom', 'Invoke-Game', 'Update-Module', 'Test-CommandExists', 'Write-ModuleLog')
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
 CmdletsToExport = @()

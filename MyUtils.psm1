@@ -17,3 +17,6 @@ Get-ChildItem -Path $PublicPath, $PrivatePath -Filter *.ps1 | ForEach-Object {
 # Only export functions in the Public folder
 $PublicFunctions = Get-ChildItem -Path $PublicPath -Filter *.ps1 | ForEach-Object { $_.BaseName }
 Export-ModuleMember -Function $PublicFunctions
+# Only export functions in the Public folder
+$PrivateFunctions = Get-ChildItem -Path $PrivatePath -Filter *.ps1 | ForEach-Object { $_.BaseName }
+Export-ModuleMember -Function $PrivateFunctions

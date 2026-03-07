@@ -1,9 +1,5 @@
 
 
 function Get-ChilditemCustom {
-	eza -l -A --group-directories-first -h --tree --level 1 --git --classify --icons always --hyperlink --mounts --classify
+	eza --long --group-directories-first -h --git --classify --icons always --hyperlink --classify
 }
-if (Test-Path Alias:ls) {
-	Remove-Item Alias:ls -Force
-}
-Set-Alias -Name ls -Value Get-ChildItemCustom

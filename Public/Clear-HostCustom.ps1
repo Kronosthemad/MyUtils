@@ -2,8 +2,25 @@
 
 # Define the new custom 'cls' command
 function Clear-HostCustom {
-    Clear-Host
-    if (Test-CommandExists "fastfetch") {
-        fastfetch
+<#
+    .SYNOPSIS
+    Brief description
+
+    .DESCRIPTION
+    Longer description
+
+    .EXAMPLE
+    Clear-HostCustom
+
+    #>
+[cmdletbinding()]
+    Param (
+	
+    )
+    Process {
+	Clear-Host
+	if (Test-CommandExists "fastfetch") {
+            fastfetch
+	}
     }
 }

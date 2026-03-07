@@ -25,7 +25,12 @@ function Set-LocationCustom {
     Author: Eli Weatherby
     Date: 2026-02-20
 #>
-    param([string]$Path = $Home)
-    Set-Location -Path $Path
-    Get-ChildItemCustom # This calls your 'ls' function below
+[cmdletbinding()]
+    Param(
+	[string]$Path = $Home
+    )
+    Process {
+	Set-Location -Path $Path
+	Get-ChildItemCustom # This calls your 'ls' function below
+    }
 }

@@ -3,15 +3,15 @@ function Invoke-ProjectBuild {
     .SYNOPSIS
         Builds a project using a specified build system.
     .PARAMETER BuildSystem
-        The tool to use: 'G++', 'Make', or 'CMake'. Defaults to 'G++'.
+        The tool to use: 'Dotnet', 'G++', 'Make', or 'CMake'. Defaults to 'Dotnet'.
     .PARAMETER Path
         The directory containing the source code. Defaults to current directory.
     #>
     [CmdletBinding()]
     param(
         [Parameter(Position = 0)]
-        [ValidateSet("G++", "Make", "CMake")]
-        [string]$BuildSystem = "G++",
+        [ValidateSet("G++", "Make", "CMake", "Dotnet")]
+        [string]$BuildSystem = "Dotnet",
 
         [Parameter(Position = 1)]
         [string]$Path = "."
@@ -27,6 +27,9 @@ function Invoke-ProjectBuild {
 
     # 2. Invoke the appropriate logic
     switch ($BuildSystem) {
+	"Dotnet" {
+	    & dotnet build $Path
+	}
         "G++" {
             # Simple compile for your C++ RPG or SFML game
             # You can adapt this to find all .cpp files automatically
