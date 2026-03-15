@@ -19,8 +19,7 @@ function Clear-HostCustom {
     )
     Process {
 	Clear-Host
-	if (Test-CommandExists "fastfetch") {
-            fastfetch
-	}
+        fastfetch
+
     }
 }

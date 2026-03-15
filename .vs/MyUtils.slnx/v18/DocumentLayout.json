@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\MyUtils.psd1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyUtils.psd1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-ProjectBuild.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Invoke-ProjectBuild.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Get-ChildItemCustom.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Get-ChildItemCustom.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Get-DiskInfo.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Get-DiskInfo.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Add-Signature.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Add-Signature.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Set-LocationCustom.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Set-LocationCustom.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Clear-HostCustom.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Clear-HostCustom.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-FuckIt.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Invoke-FuckIt.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-Game.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Invoke-Game.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\New-File.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\New-File.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Update-Module.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Public\\Update-Module.ps1||{53EE1FC9-2478-4DD6-9FE2-6B4E499EF22B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyUtils.psd1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\MyUtils.psd1",
+              "RelativeDocumentMoniker": "MyUtils.psd1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\MyUtils.psd1",
+              "RelativeToolTip": "MyUtils.psd1",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T10:02:10.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Get-ChildItemCustom.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Get-ChildItemCustom.ps1",
+              "RelativeDocumentMoniker": "Public\\Get-ChildItemCustom.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Get-ChildItemCustom.ps1",
+              "RelativeToolTip": "Public\\Get-ChildItemCustom.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:53:39.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Get-DiskInfo.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Get-DiskInfo.ps1",
+              "RelativeDocumentMoniker": "Public\\Get-DiskInfo.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Get-DiskInfo.ps1",
+              "RelativeToolTip": "Public\\Get-DiskInfo.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:53:36.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Invoke-FuckIt.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-FuckIt.ps1",
+              "RelativeDocumentMoniker": "Public\\Invoke-FuckIt.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-FuckIt.ps1",
+              "RelativeToolTip": "Public\\Invoke-FuckIt.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:53:29.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Invoke-Game.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-Game.ps1",
+              "RelativeDocumentMoniker": "Public\\Invoke-Game.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-Game.ps1",
+              "RelativeToolTip": "Public\\Invoke-Game.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:53:26.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "New-File.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\New-File.ps1",
+              "RelativeDocumentMoniker": "Public\\New-File.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\New-File.ps1",
+              "RelativeToolTip": "Public\\New-File.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:52:56.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Set-LocationCustom.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Set-LocationCustom.ps1",
+              "RelativeDocumentMoniker": "Public\\Set-LocationCustom.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Set-LocationCustom.ps1",
+              "RelativeToolTip": "Public\\Set-LocationCustom.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:52:38.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Update-Module.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Update-Module.ps1",
+              "RelativeDocumentMoniker": "Public\\Update-Module.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Update-Module.ps1",
+              "RelativeToolTip": "Public\\Update-Module.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:52:11.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Invoke-ProjectBuild.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-ProjectBuild.ps1",
+              "RelativeDocumentMoniker": "Public\\Invoke-ProjectBuild.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Invoke-ProjectBuild.ps1",
+              "RelativeToolTip": "Public\\Invoke-ProjectBuild.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:51:47.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Add-Signature.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Add-Signature.ps1",
+              "RelativeDocumentMoniker": "Public\\Add-Signature.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Add-Signature.ps1",
+              "RelativeToolTip": "Public\\Add-Signature.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:49:28.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Clear-HostCustom.ps1",
+              "DocumentMoniker": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Clear-HostCustom.ps1",
+              "RelativeDocumentMoniker": "Public\\Clear-HostCustom.ps1",
+              "ToolTip": "C:\\Users\\kronos\\Documents\\PowerShell\\Modules\\Myutils\\Public\\Clear-HostCustom.ps1",
+              "RelativeToolTip": "Public\\Clear-HostCustom.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-12T09:49:17.704Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

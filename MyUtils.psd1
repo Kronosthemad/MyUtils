@@ -24,7 +24,7 @@ GUID = '80142118-6f25-4126-a02a-eb14846158df'
 Author = 'kronos'
 
 # Company or vendor of this module
-CompanyName = 'Unknown'
+CompanyName = 'Kronosthemad'
 
 # Copyright statement for this module
 Copyright = '(c) kronos. All rights reserved.'
@@ -33,7 +33,7 @@ Copyright = '(c) kronos. All rights reserved.'
 Description = 'Custom CLI tools and build helpers'
 
 # Minimum version of the PowerShell engine required by this module
-# PowerShellVersion = ''
+PowerShellVersion = '7.0'
 
 # Name of the PowerShell host required by this module
 # PowerShellHostName = ''
@@ -48,7 +48,7 @@ Description = 'Custom CLI tools and build helpers'
 # ClrVersion = ''
 
 # Processor architecture (None, X86, Amd64) required by this module
-# ProcessorArchitecture = ''
+ProcessorArchitecture = 'None'
 
 # Modules that must be imported into the global environment prior to importing this module
 # RequiredModules = @()
@@ -69,7 +69,17 @@ Description = 'Custom CLI tools and build helpers'
 # NestedModules = @()
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
-    FunctionsToExport = @('Get-ChildItemCustom', 'New-File', 'Invoke-ProjectBuild', 'Invoke-FuckIt', 'Set-LocationCustom', 'Clear-HostCustom', 'Invoke-Game', 'Update-Module', 'Test-CommandExists', 'Write-ModuleLog')
+    FunctionsToExport = @('Get-ChildItemCustom',
+    		'New-File',
+		'Invoke-ProjectBuild',
+		'Invoke-FuckIt',
+		'Set-LocationCustom',
+		'Clear-HostCustom',
+		'Invoke-Game',
+		'Update-Module',
+		'Test-CommandExists',
+		'Write-ModuleLog',
+		'Add-Signature')
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
 CmdletsToExport = @()
@@ -88,6 +98,7 @@ AliasesToExport = @('touch', 'cls', 'cd', 'ls')
 
 # List of all files packaged with this module
 FileList = @('Public/Get-Hello.ps1', 
+    'Public/Add-Signature.ps1',
     'Public/New-File.ps1',
     'Public/Clear-HostCustom.ps1',
     'Public/Set-LocationCustom.ps1',
@@ -111,19 +122,19 @@ PrivateData = @{
         # LicenseUri = ''
 
         # A URL to the main website for this project.
-        # ProjectUri = ''
+        ProjectUri = 'https://github.com/Kronosthemad/MyUtils'
 
         # A URL to an icon representing this module.
         # IconUri = ''
 
         # ReleaseNotes of this module
-        # ReleaseNotes = ''
+        ReleaseNotes = 'Personal helpers if they are helpful to any you are more tan welcome to use them'
 
         # Prerelease string of this module
         # Prerelease = ''
 
         # Flag to indicate whether the module requires explicit user acceptance for install/update/save
-        # RequireLicenseAcceptance = $false
+        RequireLicenseAcceptance = $false
 
         # External dependent modules of this module
         # ExternalModuleDependencies = @()

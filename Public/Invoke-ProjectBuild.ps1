@@ -27,9 +27,9 @@ function Invoke-ProjectBuild {
 
     # 2. Invoke the appropriate logic
     switch ($BuildSystem) {
-	"Dotnet" {
-	    & dotnet build $Path
-	}
+	    "Dotnet" {
+	        & dotnet build $Path
+	    }
         "G++" {
             # Simple compile for your C++ RPG or SFML game
             # You can adapt this to find all .cpp files automatically
