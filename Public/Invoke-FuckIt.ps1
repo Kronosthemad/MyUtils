@@ -19,6 +19,9 @@ function Invoke-FuckIt {
     )
     Process {
 	Set-LocationCustom
+	try {
+		deactivate
+	} catch { }
 	Clear-HostCustom
     }
 }
